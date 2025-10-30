@@ -1,0 +1,70 @@
+body {
+  font-family: "Noto Sans TC", "微軟正黑體", sans-serif;
+  margin: 0;
+  background: #f6f9fc;
+  color: #333;
+}
+header {
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+header h1 {
+  margin: 0;
+  font-size: 30px;
+}
+header p {
+  margin-top: 10px;
+  font-size: 18px;
+}
+main {
+  max-width: 850px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+.step {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+  margin-bottom: 25px;
+}
+.step-header {
+  background: #00a8ff;
+  color: white;
+  padding: 18px 25px;
+  font-size: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+.step-content {
+  display: none;
+  padding: 25px;
+  background: #fdfdfd;
+  line-height: 1.8;
+  font-size: 17px;
+}
+.icon {
+  font-size: 20px;
+  transition: transform 0.3s ease;
+}
+.open .icon {
+  transform: rotate(90deg);
+}
+.summary {
+  background: #fff5cc;
+  border-left: 6px solid #fbc02d;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 30px;
+  line-height: 1.8;
+}
+footer {
+  text-align: center;
+  padding: 30px 10px;
+  color: #777;
+  font-size: 15px;
+}
